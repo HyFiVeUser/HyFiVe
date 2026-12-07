@@ -141,7 +141,11 @@
   - you can check the calibration with the command "*Cal,?*", the response should be "*?Cal,2*" and "*\*OK*"
 
 ## BlueRobotics TSYS01
-- Connect the Sensor to an I2C bus
+- Connect the Sensor to an I2C bus:
+  - white: SDA
+  - green: SCL
+  - red: +3.3 V
+  - black: GND
 - the adress should be 0x77
 - to read the calibration coefficients you have to send the following commands and read the response (2bytes)
 - the response (2bytes) is the result, represented as a hexadezimal value
