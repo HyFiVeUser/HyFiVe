@@ -22,7 +22,7 @@
 // 6               : Turner              : turbidity | phycoerythrin     : C-Flour_TRB | C-Flour_PE       : 12 | 13         : +5.0V    : 3
 
 // SELECTED_SENSOR
-#define SELECTED_SENSOR 5
+#define SELECTED_SENSOR 3
 
 //in code:
 enum SENSOR_LIST{
